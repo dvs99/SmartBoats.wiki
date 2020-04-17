@@ -41,6 +41,9 @@ The computational complexity of the stochastic algorithm implemented is O(B\*P) 
 
 ### Results and conclusions
 ![](https://github.com/dvs99/SmartBoats/blob/master/__testResults&wikiMaterial/Images/1.png?raw=true)
+![](https://github.com/dvs99/SmartBoats/blob/master/__testResults&wikiMaterial/Images/11.png?raw=true)
+![](https://github.com/dvs99/SmartBoats/blob/master/__testResults&wikiMaterial/Images/12.png?raw=true)
+![](https://github.com/dvs99/SmartBoats/blob/master/__testResults&wikiMaterial/Images/13.png?raw=true)
 
 The charts show the results of running a simulation for over 1500 generations using each of the algorithms for parent drawing, they portray the best child's score for each of the generations, and a line with the average scores to allow for easier display of the data trends involved.
 
@@ -68,6 +71,9 @@ The computational complexity of the mixed N-point crossover algorithm used for t
 The chart shows the results of running a simulation for over 1500 generations using stochastic beam search algorithm for drawing parents in combination with a the crossover algorithm for generating offsprings. All the 4 parameter combinations for the algorithm lead to suboptimal solutions, instability or not a useful solution at all so the agents produced by them can be therefore bee deemed as not fit for playing the game (just one of the charts show for simplicity purposes).
 
 ![](https://github.com/dvs99/SmartBoats/blob/master/__testResults&wikiMaterial/Images/3.png?raw=true)
+![](https://github.com/dvs99/SmartBoats/blob/master/__testResults&wikiMaterial/Images/31.png?raw=true)
+![](https://github.com/dvs99/SmartBoats/blob/master/__testResults&wikiMaterial/Images/32.png?raw=true)
+![](https://github.com/dvs99/SmartBoats/blob/master/__testResults&wikiMaterial/Images/33.png?raw=true)
 
 This second set of charts shows the results of running a simulation for over 1500 generations using deterministic best parent drawing combined with the crossover algorithms for generating offsprings. It can be clearly be seen that that using the grouped genes makes a big difference and allows to provide agents that reliably stay close to the global optimum solution for the problem among generations while needing lowest number of generations so far to be trained (they quickly reach the right solution). Furthermore, these charts also provide proof that an almost equally good agent can be developed with a mutation rate of 25% instead of 35% when using a genetic algorithm with properly grouped genes. Whether lower mutation rates can still provide equally good or even better performance should be tested for further research on the topic.
 

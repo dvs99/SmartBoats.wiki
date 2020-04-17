@@ -24,7 +24,7 @@ This prototype was built on Unity, based on several sources and my own implement
 *  Bontrager, P., Khalifa, A., Mendes, A., Togelius, J., 2016. Matching Games and Algorithms for General Video Game Playing3. Proceedings, The Twelfth AAAI Conference on Artificial Intelligence and Interactive Digital Entertainment. Retrieved April 16, 2020, from https://www.aaai.org/ocs/index.php/AIIDE/AIIDE16/paper/view/14015/13569
 *  N. Yannakakis, G., 2005. AI in Computer Games: Generating Interesting Interactive Opponents by the use of Evolutionary Computation, doctoral thesis. Retrieved April 16, 2020, from https://era.ed.ac.uk/bitstream/handle/1842/879/Yannakakis_thesis.pdf
 
-## Comparing parent selection techniques: Stochastic vs deterministic selection (8_35_false, 8_35_true_0, 8_35_true_0.5, 8_35_true_1)
+## Comparing parent selection techniques: Stochastic vs deterministic selection
 For this test, the deterministic selection algorithm was used is limited to choosing the best players of each round, using their points as a fitness function. This is the least random of the possible approaches to the problem of choosing a number of elements based on a fitness. 
 
 On the other hand, an stochastic selection algorithm was developed. It selects parents with a chance proportional to the points scored in the last round by each of them. To make the comparison more insightful a randomness reduction value (RRF, from now on) was added. It reduces the points for each players by an amount smaller than the points of the worst player, therefore increasing the point differential between players and making the worst ones be less likely to be chosen.
@@ -46,7 +46,7 @@ The charts show the results of running a simulation for over 1500 generations us
 
 It can be seen that the versions with an RRF of 0.5 and 1 have not achieved an optimal solution. RFF=0.5 avoids picking up green boxes and RFF=1 avoids the pink ones (see GIFs below). It can therefore be concluded that the use of an RFF value in the stochastic approach is detrimental to the solving of the problem, since it adds enough randomness to lead the agent to a suboptimal solution that wouldn't be archived otherwise but it is not random enough to get out of it (even if its not shown on the charts for simplicity, they spent several thousands of rounds displaying the same behavior).
 
-GIF GIF
+![](https://github.com/dvs99/SmartBoats/blob/master/__testResults&wikiMaterial/Images/gifs.gif?raw=true)
 
 The best behaving agents on this test were both the deterministic algorithm and the stochastic one with R=0, even tough the stochastic one shows more stability on the first stages of the evolution and seems to be insignificantly faster. The main theoretical advantage of stochastic search algorithms is supposed to be their ability to get out of suboptimal solutions more easily. This, together with the test data, allows to for the reasoning that a stochastic algorithm could be better than a deterministic one but in the context of our game is basically the same, since there are not many suboptimal solutions the deterministic one could fall into and further texting has lead  to thinking that will never foll on a suboptimal solution for this game.
 
@@ -65,7 +65,7 @@ The computational complexity of the mixed N-point crossover algorithm used for t
 ### Results and conclusions
 ![](https://github.com/dvs99/SmartBoats/blob/master/__testResults&wikiMaterial/Images/2.png?raw=true)
 
-The chart show the results of running a simulation for over 1500 generations using stochastic beam search algorithm for drawing parents in combination with a the crossover algorithm for generating offsprings. All the 4 parameter combinations for the algorithm lead to suboptimal solutions, instability or not a useful solution at all so the agents produced by them can be therefore bee deemed as not fit for playing the game (just one of the charts show for simplicity purposes).
+The chart shows the results of running a simulation for over 1500 generations using stochastic beam search algorithm for drawing parents in combination with a the crossover algorithm for generating offsprings. All the 4 parameter combinations for the algorithm lead to suboptimal solutions, instability or not a useful solution at all so the agents produced by them can be therefore bee deemed as not fit for playing the game (just one of the charts show for simplicity purposes).
 
 ![](https://github.com/dvs99/SmartBoats/blob/master/__testResults&wikiMaterial/Images/3.png?raw=true)
 

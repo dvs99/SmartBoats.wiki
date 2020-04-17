@@ -70,7 +70,7 @@ The computational complexity of the mixed N-point crossover algorithm used for t
 
 The chart shows the results of running a simulation for over 1500 generations using stochastic beam search algorithm for drawing parents in combination with a the crossover algorithm for generating offsprings. All the 4 parameter combinations for the algorithm lead to suboptimal solutions, instability or not a useful solution at all so the agents produced by them can be therefore bee deemed as not fit for playing the game (just one of the charts show for simplicity purposes).
 
-![](https://github.com/dvs99/SmartBoats/blob/master/__testResults&wikiMaterial/Images/3.png?raw=true)
+![](https://github.com/dvs99/SmartBoats/blob/master/__testResults&wikiMaterial/Images/3 .png?raw=true)
 ![](https://github.com/dvs99/SmartBoats/blob/master/__testResults&wikiMaterial/Images/31.png?raw=true)
 ![](https://github.com/dvs99/SmartBoats/blob/master/__testResults&wikiMaterial/Images/32.png?raw=true)
 ![](https://github.com/dvs99/SmartBoats/blob/master/__testResults&wikiMaterial/Images/33.png?raw=true)
